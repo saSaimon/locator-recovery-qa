@@ -1,0 +1,8 @@
+{
+  "name":"locator-recovery-qa",
+  "version":"1.0.0",
+  "private":true,
+  "description":"Synthetic Playwright locator recovery and mutation safety lab",
+  "scripts":{"test":"node run.mjs","typecheck":"tsc --noEmit"},
+  "devDependencies":{"@playwright/test":"1.66.1","@types/node":"22.19.7","typescript":"5.9.3"}
+}

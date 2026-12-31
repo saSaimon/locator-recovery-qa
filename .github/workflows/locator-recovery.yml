@@ -1,0 +1,36 @@
+name: Locator recovery and mutation safety
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npx playwright install --with-deps chromium
+      - run: npm test -- --out runs/ci
+        env:
+          LOCATOR_PYTHON: python
+      - name: Export portable evidence
+        if: always()
+        run: python publish_evidence.py --run runs/ci --out runs/ci-portable
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: locator-recovery-actual-run
+          path: |
+            runs/ci/
+            runs/ci-portable/

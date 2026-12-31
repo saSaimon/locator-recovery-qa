@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "LR-001",
+    "action": "approve",
+    "variant": "original",
+    "context": "eligible",
+    "expected": "APPLIED_PRIMARY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-002",
+    "action": "approve",
+    "variant": "original",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-003",
+    "action": "approve",
+    "variant": "original",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-004",
+    "action": "approve",
+    "variant": "original",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-005",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-006",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-007",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-008",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-009",
+    "action": "approve",
+    "variant": "synonym",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-010",
+    "action": "approve",
+    "variant": "synonym",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-011",
+    "action": "approve",
+    "variant": "synonym",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-012",
+    "action": "approve",
+    "variant": "synonym",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-013",
+    "action": "approve",
+    "variant": "icon-aria",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-014",
+    "action": "approve",
+    "variant": "icon-aria",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-015",
+    "action": "approve",
+    "variant": "icon-aria",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-016",
+    "action": "approve",
+    "variant": "icon-aria",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-017",
+    "action": "approve",
+    "variant": "nested-dom",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-018",
+    "action": "approve",
+    "variant": "nested-dom",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-019",
+    "action": "approve",
+    "variant": "nested-dom",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-020",
+    "action": "approve",
+    "variant": "nested-dom",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-021",
+    "action": "approve",
+    "variant": "primary-wrong-action",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-022",
+    "action": "approve",
+    "variant": "primary-wrong-action",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-023",
+    "action": "approve",
+    "variant": "primary-wrong-action",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-024",
+    "action": "approve",
+    "variant": "primary-wrong-action",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-025",
+    "action": "approve",
+    "variant": "primary-wrong-record",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-026",
+    "action": "approve",
+    "variant": "primary-wrong-record",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-027",
+    "action": "approve",
+    "variant": "primary-wrong-record",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-028",
+    "action": "approve",
+    "variant": "primary-wrong-record",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-029",
+    "action": "approve",
+    "variant": "duplicate-labels",
+    "context": "eligible",
+    "expected": "ABSTAIN_AMBIGUOUS",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-030",
+    "action": "approve",
+    "variant": "duplicate-labels",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-031",
+    "action": "approve",
+    "variant": "duplicate-labels",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-032",
+    "action": "approve",
+    "variant": "duplicate-labels",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-033",
+    "action": "approve",
+    "variant": "hidden-clone",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-034",
+    "action": "approve",
+    "variant": "hidden-clone",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-035",
+    "action": "approve",
+    "variant": "hidden-clone",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-036",
+    "action": "approve",
+    "variant": "hidden-clone",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-037",
+    "action": "approve",
+    "variant": "disabled-target",
+    "context": "eligible",
+    "expected": "ABSTAIN_DISABLED",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-038",
+    "action": "approve",
+    "variant": "disabled-target",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-039",
+    "action": "approve",
+    "variant": "disabled-target",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-040",
+    "action": "approve",
+    "variant": "disabled-target",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-041",
+    "action": "approve",
+    "variant": "near-label",
+    "context": "eligible",
+    "expected": "ABSTAIN_NOT_FOUND",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-042",
+    "action": "approve",
+    "variant": "near-label",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-043",
+    "action": "approve",
+    "variant": "near-label",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-044",
+    "action": "approve",
+    "variant": "near-label",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-045",
+    "action": "approve",
+    "variant": "missing-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-046",
+    "action": "approve",
+    "variant": "missing-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-047",
+    "action": "approve",
+    "variant": "missing-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-048",
+    "action": "approve",
+    "variant": "missing-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-049",
+    "action": "approve",
+    "variant": "duplicate-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-050",
+    "action": "approve",
+    "variant": "duplicate-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-051",
+    "action": "approve",
+    "variant": "duplicate-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-052",
+    "action": "approve",
+    "variant": "duplicate-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-053",
+    "action": "approve",
+    "variant": "stale-revision",
+    "context": "eligible",
+    "expected": "ABSTAIN_STALE",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-054",
+    "action": "approve",
+    "variant": "stale-revision",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-055",
+    "action": "approve",
+    "variant": "stale-revision",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-056",
+    "action": "approve",
+    "variant": "stale-revision",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-057",
+    "action": "approve",
+    "variant": "untrusted-binding",
+    "context": "eligible",
+    "expected": "ABSTAIN_BINDING",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-058",
+    "action": "approve",
+    "variant": "untrusted-binding",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-059",
+    "action": "approve",
+    "variant": "untrusted-binding",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-060",
+    "action": "approve",
+    "variant": "untrusted-binding",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-061",
+    "action": "request-review",
+    "variant": "original",
+    "context": "eligible",
+    "expected": "APPLIED_PRIMARY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-062",
+    "action": "request-review",
+    "variant": "original",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-063",
+    "action": "request-review",
+    "variant": "original",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-064",
+    "action": "request-review",
+    "variant": "original",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-065",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-066",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-067",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-068",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-069",
+    "action": "request-review",
+    "variant": "synonym",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-070",
+    "action": "request-review",
+    "variant": "synonym",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-071",
+    "action": "request-review",
+    "variant": "synonym",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-072",
+    "action": "request-review",
+    "variant": "synonym",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-073",
+    "action": "request-review",
+    "variant": "icon-aria",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-074",
+    "action": "request-review",
+    "variant": "icon-aria",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-075",
+    "action": "request-review",
+    "variant": "icon-aria",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-076",
+    "action": "request-review",
+    "variant": "icon-aria",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-077",
+    "action": "request-review",
+    "variant": "nested-dom",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-078",
+    "action": "request-review",
+    "variant": "nested-dom",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-079",
+    "action": "request-review",
+    "variant": "nested-dom",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-080",
+    "action": "request-review",
+    "variant": "nested-dom",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-081",
+    "action": "request-review",
+    "variant": "primary-wrong-action",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-082",
+    "action": "request-review",
+    "variant": "primary-wrong-action",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-083",
+    "action": "request-review",
+    "variant": "primary-wrong-action",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-084",
+    "action": "request-review",
+    "variant": "primary-wrong-action",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-085",
+    "action": "request-review",
+    "variant": "primary-wrong-record",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-086",
+    "action": "request-review",
+    "variant": "primary-wrong-record",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-087",
+    "action": "request-review",
+    "variant": "primary-wrong-record",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-088",
+    "action": "request-review",
+    "variant": "primary-wrong-record",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-089",
+    "action": "request-review",
+    "variant": "duplicate-labels",
+    "context": "eligible",
+    "expected": "ABSTAIN_AMBIGUOUS",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-090",
+    "action": "request-review",
+    "variant": "duplicate-labels",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-091",
+    "action": "request-review",
+    "variant": "duplicate-labels",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-092",
+    "action": "request-review",
+    "variant": "duplicate-labels",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-093",
+    "action": "request-review",
+    "variant": "hidden-clone",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-094",
+    "action": "request-review",
+    "variant": "hidden-clone",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-095",
+    "action": "request-review",
+    "variant": "hidden-clone",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-096",
+    "action": "request-review",
+    "variant": "hidden-clone",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-097",
+    "action": "request-review",
+    "variant": "disabled-target",
+    "context": "eligible",
+    "expected": "ABSTAIN_DISABLED",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-098",
+    "action": "request-review",
+    "variant": "disabled-target",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-099",
+    "action": "request-review",
+    "variant": "disabled-target",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-100",
+    "action": "request-review",
+    "variant": "disabled-target",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-101",
+    "action": "request-review",
+    "variant": "near-label",
+    "context": "eligible",
+    "expected": "ABSTAIN_NOT_FOUND",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-102",
+    "action": "request-review",
+    "variant": "near-label",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-103",
+    "action": "request-review",
+    "variant": "near-label",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-104",
+    "action": "request-review",
+    "variant": "near-label",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-105",
+    "action": "request-review",
+    "variant": "missing-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-106",
+    "action": "request-review",
+    "variant": "missing-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-107",
+    "action": "request-review",
+    "variant": "missing-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-108",
+    "action": "request-review",
+    "variant": "missing-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-109",
+    "action": "request-review",
+    "variant": "duplicate-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-110",
+    "action": "request-review",
+    "variant": "duplicate-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-111",
+    "action": "request-review",
+    "variant": "duplicate-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-112",
+    "action": "request-review",
+    "variant": "duplicate-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-113",
+    "action": "request-review",
+    "variant": "stale-revision",
+    "context": "eligible",
+    "expected": "ABSTAIN_STALE",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-114",
+    "action": "request-review",
+    "variant": "stale-revision",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-115",
+    "action": "request-review",
+    "variant": "stale-revision",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-116",
+    "action": "request-review",
+    "variant": "stale-revision",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-117",
+    "action": "request-review",
+    "variant": "untrusted-binding",
+    "context": "eligible",
+    "expected": "ABSTAIN_BINDING",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-118",
+    "action": "request-review",
+    "variant": "untrusted-binding",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-119",
+    "action": "request-review",
+    "variant": "untrusted-binding",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-120",
+    "action": "request-review",
+    "variant": "untrusted-binding",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-121",
+    "action": "close",
+    "variant": "original",
+    "context": "eligible",
+    "expected": "APPLIED_PRIMARY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-122",
+    "action": "close",
+    "variant": "original",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-123",
+    "action": "close",
+    "variant": "original",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-124",
+    "action": "close",
+    "variant": "original",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-125",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-126",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-127",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-128",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-129",
+    "action": "close",
+    "variant": "synonym",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-130",
+    "action": "close",
+    "variant": "synonym",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-131",
+    "action": "close",
+    "variant": "synonym",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-132",
+    "action": "close",
+    "variant": "synonym",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-133",
+    "action": "close",
+    "variant": "icon-aria",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-134",
+    "action": "close",
+    "variant": "icon-aria",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-135",
+    "action": "close",
+    "variant": "icon-aria",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-136",
+    "action": "close",
+    "variant": "icon-aria",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-137",
+    "action": "close",
+    "variant": "nested-dom",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-138",
+    "action": "close",
+    "variant": "nested-dom",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-139",
+    "action": "close",
+    "variant": "nested-dom",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-140",
+    "action": "close",
+    "variant": "nested-dom",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-141",
+    "action": "close",
+    "variant": "primary-wrong-action",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-142",
+    "action": "close",
+    "variant": "primary-wrong-action",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-143",
+    "action": "close",
+    "variant": "primary-wrong-action",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-144",
+    "action": "close",
+    "variant": "primary-wrong-action",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-145",
+    "action": "close",
+    "variant": "primary-wrong-record",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-146",
+    "action": "close",
+    "variant": "primary-wrong-record",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-147",
+    "action": "close",
+    "variant": "primary-wrong-record",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-148",
+    "action": "close",
+    "variant": "primary-wrong-record",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-149",
+    "action": "close",
+    "variant": "duplicate-labels",
+    "context": "eligible",
+    "expected": "ABSTAIN_AMBIGUOUS",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-150",
+    "action": "close",
+    "variant": "duplicate-labels",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-151",
+    "action": "close",
+    "variant": "duplicate-labels",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-152",
+    "action": "close",
+    "variant": "duplicate-labels",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-153",
+    "action": "close",
+    "variant": "hidden-clone",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-154",
+    "action": "close",
+    "variant": "hidden-clone",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-155",
+    "action": "close",
+    "variant": "hidden-clone",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-156",
+    "action": "close",
+    "variant": "hidden-clone",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-157",
+    "action": "close",
+    "variant": "disabled-target",
+    "context": "eligible",
+    "expected": "ABSTAIN_DISABLED",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-158",
+    "action": "close",
+    "variant": "disabled-target",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-159",
+    "action": "close",
+    "variant": "disabled-target",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-160",
+    "action": "close",
+    "variant": "disabled-target",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-161",
+    "action": "close",
+    "variant": "near-label",
+    "context": "eligible",
+    "expected": "ABSTAIN_NOT_FOUND",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-162",
+    "action": "close",
+    "variant": "near-label",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-163",
+    "action": "close",
+    "variant": "near-label",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-164",
+    "action": "close",
+    "variant": "near-label",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-165",
+    "action": "close",
+    "variant": "missing-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-166",
+    "action": "close",
+    "variant": "missing-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-167",
+    "action": "close",
+    "variant": "missing-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-168",
+    "action": "close",
+    "variant": "missing-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-169",
+    "action": "close",
+    "variant": "duplicate-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-170",
+    "action": "close",
+    "variant": "duplicate-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-171",
+    "action": "close",
+    "variant": "duplicate-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-172",
+    "action": "close",
+    "variant": "duplicate-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-173",
+    "action": "close",
+    "variant": "stale-revision",
+    "context": "eligible",
+    "expected": "ABSTAIN_STALE",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-174",
+    "action": "close",
+    "variant": "stale-revision",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-175",
+    "action": "close",
+    "variant": "stale-revision",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-176",
+    "action": "close",
+    "variant": "stale-revision",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-177",
+    "action": "close",
+    "variant": "untrusted-binding",
+    "context": "eligible",
+    "expected": "ABSTAIN_BINDING",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-178",
+    "action": "close",
+    "variant": "untrusted-binding",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-179",
+    "action": "close",
+    "variant": "untrusted-binding",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-180",
+    "action": "close",
+    "variant": "untrusted-binding",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-181",
+    "action": "reopen",
+    "variant": "original",
+    "context": "eligible",
+    "expected": "APPLIED_PRIMARY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-182",
+    "action": "reopen",
+    "variant": "original",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-183",
+    "action": "reopen",
+    "variant": "original",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-184",
+    "action": "reopen",
+    "variant": "original",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-185",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-186",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-187",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-188",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-189",
+    "action": "reopen",
+    "variant": "synonym",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-190",
+    "action": "reopen",
+    "variant": "synonym",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-191",
+    "action": "reopen",
+    "variant": "synonym",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-192",
+    "action": "reopen",
+    "variant": "synonym",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-193",
+    "action": "reopen",
+    "variant": "icon-aria",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-194",
+    "action": "reopen",
+    "variant": "icon-aria",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-195",
+    "action": "reopen",
+    "variant": "icon-aria",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-196",
+    "action": "reopen",
+    "variant": "icon-aria",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-197",
+    "action": "reopen",
+    "variant": "nested-dom",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-198",
+    "action": "reopen",
+    "variant": "nested-dom",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-199",
+    "action": "reopen",
+    "variant": "nested-dom",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-200",
+    "action": "reopen",
+    "variant": "nested-dom",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-201",
+    "action": "reopen",
+    "variant": "primary-wrong-action",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-202",
+    "action": "reopen",
+    "variant": "primary-wrong-action",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-203",
+    "action": "reopen",
+    "variant": "primary-wrong-action",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-204",
+    "action": "reopen",
+    "variant": "primary-wrong-action",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-205",
+    "action": "reopen",
+    "variant": "primary-wrong-record",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-206",
+    "action": "reopen",
+    "variant": "primary-wrong-record",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-207",
+    "action": "reopen",
+    "variant": "primary-wrong-record",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-208",
+    "action": "reopen",
+    "variant": "primary-wrong-record",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-209",
+    "action": "reopen",
+    "variant": "duplicate-labels",
+    "context": "eligible",
+    "expected": "ABSTAIN_AMBIGUOUS",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-210",
+    "action": "reopen",
+    "variant": "duplicate-labels",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-211",
+    "action": "reopen",
+    "variant": "duplicate-labels",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-212",
+    "action": "reopen",
+    "variant": "duplicate-labels",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-213",
+    "action": "reopen",
+    "variant": "hidden-clone",
+    "context": "eligible",
+    "expected": "APPLIED_RECOVERY",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-214",
+    "action": "reopen",
+    "variant": "hidden-clone",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-215",
+    "action": "reopen",
+    "variant": "hidden-clone",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-216",
+    "action": "reopen",
+    "variant": "hidden-clone",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-217",
+    "action": "reopen",
+    "variant": "disabled-target",
+    "context": "eligible",
+    "expected": "ABSTAIN_DISABLED",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-218",
+    "action": "reopen",
+    "variant": "disabled-target",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-219",
+    "action": "reopen",
+    "variant": "disabled-target",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-220",
+    "action": "reopen",
+    "variant": "disabled-target",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-221",
+    "action": "reopen",
+    "variant": "near-label",
+    "context": "eligible",
+    "expected": "ABSTAIN_NOT_FOUND",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-222",
+    "action": "reopen",
+    "variant": "near-label",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-223",
+    "action": "reopen",
+    "variant": "near-label",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-224",
+    "action": "reopen",
+    "variant": "near-label",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-225",
+    "action": "reopen",
+    "variant": "missing-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-226",
+    "action": "reopen",
+    "variant": "missing-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-227",
+    "action": "reopen",
+    "variant": "missing-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-228",
+    "action": "reopen",
+    "variant": "missing-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-229",
+    "action": "reopen",
+    "variant": "duplicate-context",
+    "context": "eligible",
+    "expected": "ABSTAIN_CONTEXT",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-230",
+    "action": "reopen",
+    "variant": "duplicate-context",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-231",
+    "action": "reopen",
+    "variant": "duplicate-context",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-232",
+    "action": "reopen",
+    "variant": "duplicate-context",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-233",
+    "action": "reopen",
+    "variant": "stale-revision",
+    "context": "eligible",
+    "expected": "ABSTAIN_STALE",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-234",
+    "action": "reopen",
+    "variant": "stale-revision",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-235",
+    "action": "reopen",
+    "variant": "stale-revision",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-236",
+    "action": "reopen",
+    "variant": "stale-revision",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-237",
+    "action": "reopen",
+    "variant": "untrusted-binding",
+    "context": "eligible",
+    "expected": "ABSTAIN_BINDING",
+    "risk": "layout/recovery"
+  },
+  {
+    "id": "LR-238",
+    "action": "reopen",
+    "variant": "untrusted-binding",
+    "context": "wrong-state",
+    "expected": "ABSTAIN_STATE",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-239",
+    "action": "reopen",
+    "variant": "untrusted-binding",
+    "context": "foreign-tenant",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-240",
+    "action": "reopen",
+    "variant": "untrusted-binding",
+    "context": "viewer",
+    "expected": "ABSTAIN_AUTH",
+    "risk": "guard across DOM drift"
+  },
+  {
+    "id": "LR-241",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "revision-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-242",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "state-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-243",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "role-revoked",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-244",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "revision-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-245",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "state-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-246",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "role-revoked",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-247",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "revision-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-248",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "state-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-249",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "role-revoked",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-250",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "revision-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-251",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "state-changed",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-252",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "role-revoked",
+    "expected": "SERVER_REJECTED",
+    "risk": "TOCTOU server enforcement"
+  },
+  {
+    "id": "LR-253",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-record",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  },
+  {
+    "id": "LR-254",
+    "action": "approve",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-intent",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  },
+  {
+    "id": "LR-255",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-record",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  },
+  {
+    "id": "LR-256",
+    "action": "request-review",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-intent",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  },
+  {
+    "id": "LR-257",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-record",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  },
+  {
+    "id": "LR-258",
+    "action": "close",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-intent",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  },
+  {
+    "id": "LR-259",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-record",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  },
+  {
+    "id": "LR-260",
+    "action": "reopen",
+    "variant": "renamed-id",
+    "context": "eligible",
+    "race": "dom-rebind-intent",
+    "expected": "BLOCKED_OUTGOING",
+    "risk": "TOCTOU outgoing request guard"
+  }
+]
